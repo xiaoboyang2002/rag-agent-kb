@@ -1,0 +1,50 @@
+{"id": 1, "q": "FastAPI 是基于哪两个库构建的？", "expect": "index.md", "keywords": [["Starlette"], ["Pydantic"]]}
+{"id": 2, "q": "FastAPI 官方宣称它的性能与哪些框架/语言相当？", "expect": "index.md", "keywords": [["NodeJS", "Node.js", "Go"]]}
+{"id": 3, "q": "写出一个最小的 FastAPI 应用，并说明如何用 uvicorn 启动它", "expect": "tutorial/first-steps.md", "keywords": [["FastAPI()"], ["uvicorn"]]}
+{"id": 4, "q": "如何让开发服务器在代码修改后自动重载？", "expect": "tutorial/first-steps.md", "keywords": [["--reload", "reload"]]}
+{"id": 5, "q": "路径参数声明为 int 类型后，FastAPI 会自动对它做哪些处理？", "expect": "tutorial/path-params.md", "keywords": [["转换", "conversion"], ["校验", "验证", "validation"]]}
+{"id": 6, "q": "为什么路径 /users/me 必须定义在 /users/{user_id} 之前？", "expect": "tutorial/path-params.md", "keywords": [["顺序", "先", "匹配"]]}
+{"id": 7, "q": "如何限制路径参数 item_id 的取值范围在 1 到 1000 之间？", "expect": "tutorial/path-params-numeric-validations.md", "keywords": [["Path("], ["ge"], ["le"]]}
+{"id": 8, "q": "查询参数 limit 要设置默认值 10 且可选，应该怎么写？", "expect": "tutorial/query-params.md", "keywords": [["limit"], ["10"]]}
+{"id": 9, "q": "如何声明一个必填的查询参数？", "expect": "tutorial/query-params.md", "keywords": [["必填", "required"]]}
+{"id": 10, "q": "bool 类型的查询参数传入 yes、on、1 时会被如何转换？", "expect": "tutorial/query-params.md", "keywords": [["bool"], ["True", "true", "真", "1"]]}
+{"id": 11, "q": "如何用 Pydantic 模型把多个查询参数组织在一起？用哪个函数声明？", "expect": "tutorial/query-param-models.md", "keywords": [["Query"], ["模型", "model", "Model"]]}
+{"id": 12, "q": "如何用 Pydantic 模型接收 JSON 请求体？", "expect": "tutorial/body.md", "keywords": [["BaseModel"], ["请求体", "body", "Body"]]}
+{"id": 13, "q": "如何给请求体字段增加校验，例如价格 price 必须大于 0？", "expect": "tutorial/body-fields.md", "keywords": [["Field"], ["gt"]]}
+{"id": 14, "q": "同时接收 item 和 user 两个请求体参数时，发送的 JSON 应该是什么结构？", "expect": "tutorial/body-multiple-params.md", "keywords": [["item"], ["user"], ["键", "嵌套", "key"]]}
+{"id": 15, "q": "请求体中的嵌套对象（item 里包含 image）应该如何定义？", "expect": "tutorial/body-nested-models.md", "keywords": [["嵌套", "nested", "模型", "Model", "Image"]]}
+{"id": 16, "q": "PUT 更新资源时，如何只更新客户端传入的字段，避免把未传字段置空？", "expect": "tutorial/body-updates.md", "keywords": [["exclude_unset"], ["model_copy", "update"]]}
+{"id": 17, "q": "如何声明请求头参数 user_agent 并自动把下划线转换为连字符？", "expect": "tutorial/header-params.md", "keywords": [["Header"], ["user"]]}
+{"id": 18, "q": "如何读取 Cookie 参数 session_id？", "expect": "tutorial/cookie-params.md", "keywords": [["Cookie"], ["session"]]}
+{"id": 19, "q": "如何接收表单字段 username 和 password？需要什么依赖？", "expect": "tutorial/request-forms.md", "keywords": [["Form"]]}
+{"id": 20, "q": "如何接收上传文件？异步读写文件内容用什么类型？", "expect": "tutorial/request-files.md", "keywords": [["File"], ["UploadFile"]]}
+{"id": 21, "q": "同时接收表单和文件时，请求的 Content-Type 必须是什么格式？", "expect": "tutorial/request-forms-and-files.md", "keywords": [["multipart"]]}
+{"id": 22, "q": "如何抛出一个返回 404 状态并带自定义详情的 HTTP 异常？", "expect": "tutorial/handling-errors.md", "keywords": [["HTTPException"], ["404"], ["detail"]]}
+{"id": 23, "q": "如何自定义 HTTPException 的响应体？用哪个装饰器注册处理器？", "expect": "tutorial/handling-errors.md", "keywords": [["exception_handler"], ["HTTPException"]]}
+{"id": 24, "q": "response_model 的作用是什么？它会对返回数据做哪些处理？", "expect": "tutorial/response-model.md", "keywords": [["response_model"], ["过滤", "filter", "排除", "exclude", "转换", "校验"]]}
+{"id": 25, "q": "如何让路径操作成功时返回 201 状态码？", "expect": "tutorial/response-status-code.md", "keywords": [["status_code"], ["201"]]}
+{"id": 26, "q": "如何在响应中添加自定义 Header（例如 X-Cat-Dog）？", "expect": "advanced/response-headers.md", "keywords": [["Response"], ["header", "Header"]]}
+{"id": 27, "q": "如何给 API 设置 title、version、description 等元数据？", "expect": "tutorial/metadata.md", "keywords": [["title"], ["version"], ["description"]]}
+{"id": 28, "q": "如何用 @app.middleware('http') 创建中间件并在响应头加自定义字段？", "expect": "tutorial/middleware.md", "keywords": [["middleware"], ["add_header", "headers"]]}
+{"id": 29, "q": "如何配置 CORS 允许所有来源？需要添加哪个中间件？", "expect": "tutorial/cors.md", "keywords": [["CORSMiddleware"], ["allow_origins"]]}
+{"id": 30, "q": "如何把 ./static 目录挂载到 /static 路径提供静态文件？", "expect": "tutorial/static-files.md", "keywords": [["StaticFiles"], ["mount"], ["static"]]}
+{"id": 31, "q": "如何给路径操作添加后台任务？参数名是什么？", "expect": "tutorial/background-tasks.md", "keywords": [["BackgroundTasks", "background_tasks"]]}
+{"id": 32, "q": "依赖注入用哪个函数声明？依赖的返回值在路径操作中如何使用？", "expect": "tutorial/dependencies/index.md", "keywords": [["Depends"]]}
+{"id": 33, "q": "如何把一个类作为依赖注入？类名后面加不加括号有什么区别？", "expect": "tutorial/dependencies/classes-as-dependencies.md", "keywords": [["Depends"], ["类", "class", "实例", "__init__"]]}
+{"id": 34, "q": "带 yield 的依赖里，yield 之后的代码在什么时候执行？", "expect": "tutorial/dependencies/dependencies-with-yield.md", "keywords": [["yield"], ["之后", "清理", "cleanup", "退出", "完成", "response"]]}
+{"id": 35, "q": "如何把某个依赖应用到应用中所有路径操作？", "expect": "tutorial/dependencies/global-dependencies.md", "keywords": [["dependencies"], ["Depends"]]}
+{"id": 36, "q": "如何用 OAuth2PasswordBearer 声明 token 并在路径操作中获取它？", "expect": "tutorial/security/first-steps.md", "keywords": [["OAuth2PasswordBearer"], ["token"]]}
+{"id": 37, "q": "如何生成和校验 JWT？密码哈希用什么库？", "expect": "tutorial/security/oauth2-jwt.md", "keywords": [["jwt", "JWT", "jose"], ["passlib", "密码", "hash", "CryptContext"]]}
+{"id": 38, "q": "如何根据 token 获取当前用户，凭证无效时返回什么状态码？", "expect": "tutorial/security/get-current-user.md", "keywords": [["401", "credentials", "当前用户", "current_user"]]}
+{"id": 39, "q": "如何使用 TestClient 测试 FastAPI 应用并断言响应？", "expect": "tutorial/testing.md", "keywords": [["TestClient"], ["status_code", "200"]]}
+{"id": 40, "q": "使用 SQLModel 时，创建数据库和表的函数是什么？", "expect": "tutorial/sql-databases.md", "keywords": [["SQLModel"], ["create"]]}
+{"id": 41, "q": "大型项目拆分时如何用 APIRouter 组织路由并挂到 app 上？", "expect": "tutorial/bigger-applications.md", "keywords": [["APIRouter"], ["include_router"]]}
+{"id": 42, "q": "如何实现 Server-Sent Events 服务端推送？需要哪个响应类？", "expect": "tutorial/server-sent-events.md", "keywords": [["EventSourceResponse", "ServerSentEvent"], ["sse", "SSE"]]}
+{"id": 43, "q": "如何用 StreamingResponse 返回 JSON Lines（ndjson）流？", "expect": "tutorial/stream-json-lines.md", "keywords": [["StreamingResponse"], ["ndjson", "JSON Lines", "json lines"]]}
+{"id": 44, "q": "如何基于 BaseHTTPMiddleware 编写自定义中间件？要重写哪个方法？", "expect": "advanced/middleware.md", "keywords": [["BaseHTTPMiddleware", "dispatch"]]}
+{"id": 45, "q": "如何为响应添加自定义 Header？可以直接设置 response.header 也可以返回 Response 对象吗？", "expect": "advanced/response-headers.md", "keywords": [["Response"], ["header", "Header"]]}
+{"id": 46, "q": "如何用 async 生成器配合 StreamingResponse 返回流式数据？", "expect": "advanced/stream-data.md", "keywords": [["StreamingResponse"], ["yield", "async"]]}
+{"id": 47, "q": "官方 Dockerfile 示例为什么要用多阶段构建并加 --no-cache-dir？", "expect": "deployment/docker.md", "keywords": [["多阶段", "multi-stage", "builder", "stage"], ["no-cache-dir", "cache"]]}
+{"id": 48, "q": "如何让本地开发环境使用 HTTPS？推荐用什么工具生成本地证书？", "expect": "deployment/https.md", "keywords": [["mkcert"]]}
+{"id": 49, "q": "如何在测试中覆盖依赖（dependency overrides）以替换真实依赖？", "expect": "advanced/testing-dependencies.md", "keywords": [["dependency_overrides"]]}
+{"id": 50, "q": "如何定义 WebSocket 端点并接受客户端连接？", "expect": "advanced/websockets.md", "keywords": [["websocket", "WebSocket"], ["accept"]]}

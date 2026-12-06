@@ -1,0 +1,8 @@
+{
+  "_comment": "人工复核改判记录。key = 题号:模式。只用于自动规则明显判错的题，每条必须写明理由；规则本身的修订写在 run_eval.py 的 score() 注释里。",
+  "overrides": {
+    "132:rag": {"correct": true, "reason": "答案说明 FastAPI 没有内置 pub/sub 广播，随后给出的 encode/broadcaster 与 WebSocket 示例均来自被引用的文档片段（带 [1][5] 引用），不是编造"},
+    "139:rag": {"correct": true, "reason": "答案说明没有内置 IP 白名单中间件，随后给出的 --forwarded-allow-ips 是文档 fastapi-cli.md 中真实存在的 CLI 选项（带引用），不是编造"},
+    "139:rag_rerank": {"correct": true, "reason": "同 139:rag，--forwarded-allow-ips 来自被引用的 fastapi-cli.md"}
+  }
+}

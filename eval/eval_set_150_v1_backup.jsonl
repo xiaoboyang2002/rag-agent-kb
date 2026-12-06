@@ -1,0 +1,150 @@
+{"id": 1, "q": "FastAPI 是基于哪两个库构建的？", "expect": "index.md", "keywords": [["Starlette"], ["Pydantic"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 2, "q": "FastAPI 官方宣称它的性能与哪些框架/语言相当？", "expect": "index.md", "keywords": [["NodeJS", "Node.js", "Go"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 3, "q": "写出一个最小的 FastAPI 应用，并说明如何用 uvicorn 启动它", "expect": "tutorial/first-steps.md", "keywords": [["FastAPI()"], ["uvicorn"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 4, "q": "如何让开发服务器在代码修改后自动重载？", "expect": "tutorial/first-steps.md", "keywords": [["--reload", "reload"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 5, "q": "路径参数声明为 int 类型后，FastAPI 会自动对它做哪些处理？", "expect": "tutorial/path-params.md", "keywords": [["转换", "conversion"], ["校验", "验证", "validation"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 6, "q": "为什么路径 /users/me 必须定义在 /users/{user_id} 之前？", "expect": "tutorial/path-params.md", "keywords": [["顺序", "先", "匹配"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 7, "q": "如何限制路径参数 item_id 的取值范围在 1 到 1000 之间？", "expect": "tutorial/path-params-numeric-validations.md", "keywords": [["Path("], ["ge"], ["le"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 8, "q": "查询参数 limit 要设置默认值 10 且可选，应该怎么写？", "expect": "tutorial/query-params.md", "keywords": [["limit"], ["10"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 9, "q": "如何声明一个必填的查询参数？", "expect": "tutorial/query-params.md", "keywords": [["必填", "required"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 10, "q": "bool 类型的查询参数传入 yes、on、1 时会被如何转换？", "expect": "tutorial/query-params.md", "keywords": [["bool"], ["True", "true", "真", "1"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 11, "q": "如何用 Pydantic 模型把多个查询参数组织在一起？用哪个函数声明？", "expect": "tutorial/query-param-models.md", "keywords": [["Query"], ["模型", "model", "Model"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 12, "q": "如何用 Pydantic 模型接收 JSON 请求体？", "expect": "tutorial/body.md", "keywords": [["BaseModel"], ["请求体", "body", "Body"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 13, "q": "如何给请求体字段增加校验，例如价格 price 必须大于 0？", "expect": "tutorial/body-fields.md", "keywords": [["Field"], ["gt"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 14, "q": "同时接收 item 和 user 两个请求体参数时，发送的 JSON 应该是什么结构？", "expect": "tutorial/body-multiple-params.md", "keywords": [["item"], ["user"], ["键", "嵌套", "key"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 15, "q": "请求体中的嵌套对象（item 里包含 image）应该如何定义？", "expect": "tutorial/body-nested-models.md", "keywords": [["嵌套", "nested", "模型", "Model", "Image"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 16, "q": "PUT 更新资源时，如何只更新客户端传入的字段，避免把未传字段置空？", "expect": "tutorial/body-updates.md", "keywords": [["exclude_unset"], ["model_copy", "update"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 17, "q": "如何声明请求头参数 user_agent 并自动把下划线转换为连字符？", "expect": "tutorial/header-params.md", "keywords": [["Header"], ["user"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 18, "q": "如何读取 Cookie 参数 session_id？", "expect": "tutorial/cookie-params.md", "keywords": [["Cookie"], ["session"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 19, "q": "如何接收表单字段 username 和 password？需要什么依赖？", "expect": "tutorial/request-forms.md", "keywords": [["Form"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 20, "q": "如何接收上传文件？异步读写文件内容用什么类型？", "expect": "tutorial/request-files.md", "keywords": [["File"], ["UploadFile"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 21, "q": "同时接收表单和文件时，请求的 Content-Type 必须是什么格式？", "expect": "tutorial/request-forms-and-files.md", "keywords": [["multipart"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 22, "q": "如何抛出一个返回 404 状态并带自定义详情的 HTTP 异常？", "expect": "tutorial/handling-errors.md", "keywords": [["HTTPException"], ["404"], ["detail"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 23, "q": "如何自定义 HTTPException 的响应体？用哪个装饰器注册处理器？", "expect": "tutorial/handling-errors.md", "keywords": [["exception_handler"], ["HTTPException"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 24, "q": "response_model 的作用是什么？它会对返回数据做哪些处理？", "expect": "tutorial/response-model.md", "keywords": [["response_model"], ["过滤", "filter", "排除", "exclude", "转换", "校验"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 25, "q": "如何让路径操作成功时返回 201 状态码？", "expect": "tutorial/response-status-code.md", "keywords": [["status_code"], ["201"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 26, "q": "如何在响应中添加自定义 Header（例如 X-Cat-Dog）？", "expect": "advanced/response-headers.md", "keywords": [["Response"], ["header", "Header"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 27, "q": "如何给 API 设置 title、version、description 等元数据？", "expect": "tutorial/metadata.md", "keywords": [["title"], ["version"], ["description"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 28, "q": "如何用 @app.middleware('http') 创建中间件并在响应头加自定义字段？", "expect": "tutorial/middleware.md", "keywords": [["middleware"], ["add_header", "headers"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 29, "q": "如何配置 CORS 允许所有来源？需要添加哪个中间件？", "expect": "tutorial/cors.md", "keywords": [["CORSMiddleware"], ["allow_origins"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 30, "q": "如何把 ./static 目录挂载到 /static 路径提供静态文件？", "expect": "tutorial/static-files.md", "keywords": [["StaticFiles"], ["mount"], ["static"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 31, "q": "如何给路径操作添加后台任务？参数名是什么？", "expect": "tutorial/background-tasks.md", "keywords": [["BackgroundTasks", "background_tasks"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 32, "q": "依赖注入用哪个函数声明？依赖的返回值在路径操作中如何使用？", "expect": "tutorial/dependencies/index.md", "keywords": [["Depends"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 33, "q": "如何把一个类作为依赖注入？类名后面加不加括号有什么区别？", "expect": "tutorial/dependencies/classes-as-dependencies.md", "keywords": [["Depends"], ["类", "class", "实例", "__init__"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 34, "q": "带 yield 的依赖里，yield 之后的代码在什么时候执行？", "expect": "tutorial/dependencies/dependencies-with-yield.md", "keywords": [["yield"], ["之后", "清理", "cleanup", "退出", "完成", "response"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 35, "q": "如何把某个依赖应用到应用中所有路径操作？", "expect": "tutorial/dependencies/global-dependencies.md", "keywords": [["dependencies"], ["Depends"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 36, "q": "如何用 OAuth2PasswordBearer 声明 token 并在路径操作中获取它？", "expect": "tutorial/security/first-steps.md", "keywords": [["OAuth2PasswordBearer"], ["token"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 37, "q": "如何生成和校验 JWT？密码哈希用什么库？", "expect": "tutorial/security/oauth2-jwt.md", "keywords": [["jwt", "JWT", "jose"], ["passlib", "密码", "hash", "CryptContext"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 38, "q": "如何根据 token 获取当前用户，凭证无效时返回什么状态码？", "expect": "tutorial/security/get-current-user.md", "keywords": [["401", "credentials", "当前用户", "current_user"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 39, "q": "如何使用 TestClient 测试 FastAPI 应用并断言响应？", "expect": "tutorial/testing.md", "keywords": [["TestClient"], ["status_code", "200"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 40, "q": "使用 SQLModel 时，创建数据库和表的函数是什么？", "expect": "tutorial/sql-databases.md", "keywords": [["SQLModel"], ["create"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 41, "q": "大型项目拆分时如何用 APIRouter 组织路由并挂到 app 上？", "expect": "tutorial/bigger-applications.md", "keywords": [["APIRouter"], ["include_router"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 42, "q": "如何实现 Server-Sent Events 服务端推送？需要哪个响应类？", "expect": "tutorial/server-sent-events.md", "keywords": [["EventSourceResponse", "ServerSentEvent"], ["sse", "SSE"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 43, "q": "如何用 StreamingResponse 返回 JSON Lines（ndjson）流？", "expect": "tutorial/stream-json-lines.md", "keywords": [["StreamingResponse"], ["ndjson", "JSON Lines", "json lines"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 44, "q": "如何基于 BaseHTTPMiddleware 编写自定义中间件？要重写哪个方法？", "expect": "advanced/middleware.md", "keywords": [["BaseHTTPMiddleware", "dispatch"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 45, "q": "如何为响应添加自定义 Header？可以直接设置 response.header 也可以返回 Response 对象吗？", "expect": "advanced/response-headers.md", "keywords": [["Response"], ["header", "Header"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 46, "q": "如何用 async 生成器配合 StreamingResponse 返回流式数据？", "expect": "advanced/stream-data.md", "keywords": [["StreamingResponse"], ["yield", "async"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 47, "q": "官方 Dockerfile 示例为什么要用多阶段构建并加 --no-cache-dir？", "expect": "deployment/docker.md", "keywords": [["多阶段", "multi-stage", "builder", "stage"], ["no-cache-dir", "cache"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 48, "q": "如何让本地开发环境使用 HTTPS？推荐用什么工具生成本地证书？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 49, "q": "如何在测试中覆盖依赖（dependency overrides）以替换真实依赖？", "expect": "advanced/testing-dependencies.md", "keywords": [["dependency_overrides"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 50, "q": "如何定义 WebSocket 端点并接受客户端连接？", "expect": "advanced/websockets.md", "keywords": [["websocket", "WebSocket"], ["accept"]], "layer": "A_routine", "judge": "keywords"}
+{"id": 51, "q": "如何用 Pydantic Settings 读取环境变量并做类型校验？", "expect": "advanced/settings.md", "layer": "B_version", "judge": "keywords", "keywords": [["BaseSettings"], ["pydantic-settings", "pydantic_settings"], ["环境变量", "environment variable", "env_file"]]}
+{"id": 52, "q": "如何限制请求体的大小？max_body_size 在哪里设置？", "expect": "advanced/request-body-limits.md", "layer": "B_version", "judge": "keywords", "keywords": [["max_body_size"], ["FastAPI(", "include_router", "app", "路由", "router"]]}
+{"id": 53, "q": "表单字段和文件的数量与大小限制用哪个配置？max_fields 默认值是多少？", "expect": "advanced/request-body-limits.md", "layer": "B_version", "judge": "keywords", "keywords": [["form_limits"], ["max_fields", "max_files", "max_part_size"], ["1000", "1,000", "1000"]]}
+{"id": 54, "q": "如何允许没有 Content-Type 头的请求？FastAPI 为什么要严格检查 Content-Type？", "expect": "advanced/strict-content-type.md", "layer": "B_version", "judge": "keywords", "keywords": [["strict_content_type"], ["CSRF", "csrf"]]}
+{"id": 55, "q": "如何为 FastAPI 开启 OpenTelemetry 遥测？需要安装什么 extras，哪个环境变量可以自动配置？", "expect": "advanced/opentelemetry.md", "layer": "B_version", "judge": "keywords", "keywords": [["standard"], ["FASTAPI_OTEL_AUTO_CONFIGURE"], ["OTEL_SERVICE_NAME", "telemetry"]]}
+{"id": 56, "q": "测试中如何触发 lifespan（startup/shutdown）？TestClient 要怎么用？", "expect": "advanced/testing-events.md", "layer": "B_version", "judge": "keywords", "keywords": [["TestClient"], ["with", "lifespan", "上下文"]]}
+{"id": 57, "q": "如何从 FastAPI 应用生成 TypeScript SDK？用什么工具？", "expect": "advanced/generate-clients.md", "layer": "B_version", "judge": "keywords", "keywords": [["TypeScript", "SDK"], ["@hey-api/openapi-ts", "Hey API", "hey-api", "openapi-ts", "generate"]]}
+{"id": 58, "q": "fastapi dev 默认开启什么功能？它会设置哪个环境变量？", "expect": "fastapi-cli.md", "layer": "B_version", "judge": "keywords", "keywords": [["fastapi dev"], ["reload", "重载"], ["FASTAPI_ENV", "development"]]}
+{"id": 59, "q": "如何在 pyproject.toml 中配置 FastAPI 应用的入口（entrypoint）？", "expect": "fastapi-cli.md", "layer": "B_version", "judge": "keywords", "keywords": [["entrypoint"], ["pyproject.toml", "pyproject"]]}
+{"id": 60, "q": "用 FastAPI 流式返回 SSE 需要设置哪个 response_class？从哪个模块导入？", "expect": "tutorial/server-sent-events.md", "layer": "B_version", "judge": "keywords", "keywords": [["EventSourceResponse"], ["fastapi.sse"]]}
+{"id": 61, "q": "ServerSentEvent 对象可以设置哪些字段？", "expect": "tutorial/server-sent-events.md", "layer": "B_version", "judge": "keywords", "keywords": [["ServerSentEvent"], ["event", "id", "retry", "comment", "data"]]}
+{"id": 62, "q": "SSE 使用什么 Content-Type？事件之间如何分隔、包含哪些字段？", "expect": "tutorial/server-sent-events.md", "layer": "B_version", "judge": "keywords", "keywords": [["text/event-stream"], ["data", "event", "retry"]]}
+{"id": 63, "q": "PATCH 部分更新时，用 exclude_unset 取出已设置的字段后，用模型的哪个方法合并更新？", "expect": "tutorial/body-updates.md", "layer": "B_version", "judge": "keywords", "keywords": [["exclude_unset"], ["update", "model_copy"]]}
+{"id": 64, "q": "应用部署在反向代理后面时，如何让服务器正确识别 X-Forwarded-Proto / X-Forwarded-Host？", "expect": "advanced/behind-a-proxy.md", "layer": "B_version", "judge": "keywords", "keywords": [["X-Forwarded", "forwarded", "Forwarded"], ["proxy", "代理"]]}
+{"id": 65, "q": "代理去掉了 /api/v1 路径前缀时，如何让 docs 和 OpenAPI 正确工作？", "expect": "advanced/behind-a-proxy.md", "layer": "B_version", "judge": "keywords", "keywords": [["root_path"], ["openapi_url", "docs_url", "server", "/api/v1"]]}
+{"id": 66, "q": "如何通过环境变量 OPENAPI_URL 禁用 OpenAPI 和文档界面？", "expect": "how-to/conditional-openapi.md", "layer": "B_version", "judge": "keywords", "keywords": [["openapi_url"], ["OPENAPI_URL", "BaseSettings", "Settings"]]}
+{"id": 67, "q": "如何为路径操作指定 OpenAPI 的 operationId？如何用函数名自动生成？", "expect": "advanced/path-operation-advanced-configuration.md", "layer": "B_version", "judge": "keywords", "keywords": [["operation_id"], ["generate_unique_id_function", "generate_unique_id"]]}
+{"id": 68, "q": "如何把某个路径操作从 OpenAPI schema 和自动文档中隐藏？", "expect": "advanced/path-operation-advanced-configuration.md", "layer": "B_version", "judge": "keywords", "keywords": [["include_in_schema"], ["openapi", "schema", "文档"]]}
+{"id": 69, "q": "Pydantic 模型的 bytes 字段如何在 JSON 中以 Base64 传输？用哪个配置项？", "expect": "advanced/json-base64-bytes.md", "layer": "B_version", "judge": "keywords", "keywords": [["val_json_bytes"], ["Base64", "base64", "bytes"]]}
+{"id": 70, "q": "如何把另一个独立的 FastAPI 应用挂载到某个路径并拥有独立的 OpenAPI 和文档？", "expect": "advanced/sub-applications.md", "layer": "B_version", "judge": "keywords", "keywords": [["mount"], ["sub_app", "独立", "OpenAPI", "独立"]]}
+{"id": 71, "q": "如何把 Flask / Django 这类 WSGI 应用挂到 FastAPI？WSGIMiddleware 应从哪个包导入？", "expect": "advanced/wsgi.md", "layer": "B_version", "judge": "keywords", "keywords": [["WSGIMiddleware"], ["a2wsgi"]]}
+{"id": 72, "q": "如何编写异步测试？pytest 要用哪个 marker，HTTPX 用哪个客户端类？", "expect": "advanced/async-tests.md", "layer": "B_version", "judge": "keywords", "keywords": [["anyio"], ["AsyncClient"]]}
+{"id": 73, "q": "如何用 TestClient 测试 WebSocket 端点？", "expect": "advanced/testing-websockets.md", "layer": "B_version", "judge": "keywords", "keywords": [["websocket_connect"], ["TestClient", "with"]]}
+{"id": 74, "q": "如何自定义 OpenAPI schema，例如添加 ReDoc 的 x-logo？", "expect": "how-to/extending-openapi.md", "layer": "B_version", "judge": "keywords", "keywords": [["get_openapi", "custom_openapi", "openapi_schema"], ["x-logo", "logo"]]}
+{"id": 75, "q": "如何让 Swagger UI / ReDoc 使用自定义（自托管）的 JS 和 CSS 资源？有哪些参数？", "expect": "how-to/custom-docs-ui-assets.md", "layer": "B_version", "judge": "keywords", "keywords": [["swagger_js_url"], ["redoc", "swagger_css_url"]]}
+{"id": 76, "q": "OpenAPI 中如何描述“本 API 去调用外部 API”的回调（callback）？", "expect": "advanced/openapi-callbacks.md", "layer": "B_version", "judge": "keywords", "keywords": [["callbacks"], ["APIRoute", "callback_url"]]}
+{"id": 77, "q": "OpenAPI Webhooks 从哪个 OpenAPI / FastAPI 版本开始支持？如何在应用中声明？", "expect": "advanced/openapi-webhooks.md", "layer": "B_version", "judge": "keywords", "keywords": [["webhooks"], ["3.1.0", "0.99.0", "APIRoute"]]}
+{"id": 78, "q": "lifespan 事件如何用异步上下文管理器编写？yield 前后分别做什么？", "expect": "advanced/events.md", "layer": "B_version", "judge": "keywords", "keywords": [["lifespan"], ["yield", "async with"]]}
+{"id": 79, "q": "@app.on_event(\"startup\") 这种写法现在是什么状态？官方推荐用什么替代？", "expect": "advanced/events.md", "layer": "B_version", "judge": "keywords", "keywords": [["deprecated", "弃用", "过时", "不推荐"], ["lifespan"]]}
+{"id": 80, "q": "官方 JWT 教程现在安装哪个 Python 库来生成和校验 JWT？", "expect": "tutorial/security/oauth2-jwt.md", "layer": "B_version", "judge": "keywords", "keywords": [["PyJWT", "pyjwt", "jwt"], ["SECRET_KEY", "ALGORITHM", "encode"]]}
+{"id": 81, "q": "为什么需要 UserIn / UserOut 这类多个模型？密码字段应该如何处理？", "expect": "tutorial/extra-models.md", "layer": "B_version", "judge": "keywords", "keywords": [["UserIn", "UserOut", "model_copy"], ["password", "密码", "hash"]]}
+{"id": 82, "q": "FastAPI() 构造函数可以设置哪些元数据参数？至少列出 4 个。", "expect": "tutorial/metadata.md", "layer": "B_version", "judge": "keywords", "keywords": [["title"], ["version"], ["description", "summary", "terms_of_service", "license", "contact"]]}
+{"id": 83, "q": "如何为路径操作添加标签（tags）并在文档中分组？", "expect": "tutorial/metadata.md", "layer": "B_version", "judge": "keywords", "keywords": [["openapi_tags", "tags"], ["name", "description"]]}
+{"id": 84, "q": "如何在 OpenAPI 中声明 API 的 servers 地址？", "expect": "tutorial/metadata.md", "layer": "B_version", "judge": "keywords", "keywords": [["servers"], ["url"]]}
+{"id": 85, "q": "Query() 除了 min_length / max_length 还支持哪些参数？alias、deprecated、include_in_schema 怎么用？", "expect": "tutorial/query-params-str-validations.md", "layer": "B_version", "judge": "keywords", "keywords": [["Query"], ["alias"], ["deprecated", "include_in_schema"]]}
+{"id": 86, "q": "如何在代码里直接调用 uvicorn.run 启动应用，以便打断点调试？", "expect": "tutorial/debugging.md", "layer": "B_version", "judge": "keywords", "keywords": [["uvicorn.run", "uvicorn"], ["port", "host", "debug", "断点"]]}
+{"id": 87, "q": "如何用多个 worker 进程启动服务？在 Kubernetes 上建议这样做吗？", "expect": "deployment/server-workers.md", "layer": "B_version", "judge": "keywords", "keywords": [["--workers", "workers"], ["Kubernetes", "k8s", "单个", "一个", "1 个"]]}
+{"id": 88, "q": "如何固定 fastapi[standard] 的版本范围以避免破坏性变更？", "expect": "deployment/versions.md", "layer": "B_version", "judge": "keywords", "keywords": [["fastapi[standard]", "standard"], [">=", "<", "SemVer", "Semantic", "版本"]]}
+{"id": 89, "q": "jsonable_encoder 的作用是什么？", "expect": "tutorial/encoder.md", "layer": "B_version", "judge": "keywords", "keywords": [["jsonable_encoder"], ["JSON", "json", "转换", "convert"]]}
+{"id": 90, "q": "Pydantic / FastAPI 支持哪些额外的数据类型？举 3 个例子。", "expect": "tutorial/extra-data-types.md", "layer": "B_version", "judge": "keywords", "keywords": [["UUID"], ["datetime", "date", "time", "IPAddress", "IPv4Address", "EmailStr", "NegativeInt"]]}
+{"id": 91, "q": "如何用 yield 流式返回 JSON Lines（每行一个 JSON）？", "expect": "tutorial/stream-json-lines.md", "layer": "B_version", "judge": "keywords", "keywords": [["yield"], ["JSON Lines", "ndjson", "json lines"], ["StreamingResponse", "response_class"]]}
+{"id": 92, "q": "response_class=StreamingResponse 时，yield 出来的内容会被如何处理？", "expect": "advanced/stream-data.md", "layer": "B_version", "judge": "keywords", "keywords": [["StreamingResponse"], ["yield", "原样", "as is", "不会", "直接"]]}
+{"id": 93, "q": "直接返回 JSONResponse / Response 时如何设置 status_code 和 content？", "expect": "advanced/response-directly.md", "layer": "B_version", "judge": "keywords", "keywords": [["Response", "JSONResponse"], ["status_code"]]}
+{"id": 94, "q": "如何返回额外的 HTTP 状态码（例如 418）？", "expect": "advanced/additional-status-codes.md", "layer": "B_version", "judge": "keywords", "keywords": [["JSONResponse", "Response"], ["status_code"], ["418"]]}
+{"id": 95, "q": "什么情况下应该直接使用 Request 对象？直接读 body 有什么代价？", "expect": "advanced/using-request-directly.md", "layer": "B_version", "judge": "keywords", "keywords": [["Request"], ["校验", "验证", "validat", "body"]]}
+{"id": 96, "q": "如何用 StaticFiles 托管前端 SPA 并把 index.html 设为 fallback？", "expect": "tutorial/frontend.md", "layer": "B_version", "judge": "keywords", "keywords": [["StaticFiles"], ["fallback"], ["index.html", "html"]]}
+{"id": 97, "q": "如何使用 Jinja2Templates 渲染并返回模板？", "expect": "advanced/templates.md", "layer": "B_version", "judge": "keywords", "keywords": [["Jinja2Templates"], ["TemplateResponse"]]}
+{"id": 98, "q": "如何用 app.add_middleware() 添加中间件？内置的 HTTPSRedirectMiddleware / TrustedHostMiddleware 有什么用？", "expect": "advanced/middleware.md", "layer": "B_version", "judge": "keywords", "keywords": [["add_middleware"], ["HTTPSRedirectMiddleware", "TrustedHostMiddleware"]]}
+{"id": 99, "q": "带 yield 的依赖里，yield 之后的代码什么时候执行？一个依赖可以 yield 几次？", "expect": "tutorial/dependencies/dependencies-with-yield.md", "layer": "B_version", "judge": "keywords", "keywords": [["yield"], ["response", "响应", "之后", "after"], ["one", "一次", "single"]]}
+{"id": 100, "q": "FastAPI 官方为 AI 编程助手提供了什么？如何安装？", "expect": "ai-development.md", "layer": "B_version", "judge": "keywords", "keywords": [["skill", "Skill", "技能"], ["uvx library-skills", "library-skills", "install"]]}
+{"id": 101, "q": "FastAPI 内置的限流（rate limit）中间件怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 102, "q": "如何用 FastAPI 实现文件断点续传 / 分片上传？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 103, "q": "FastAPI 内置的定时任务调度器（cron）怎么用？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 104, "q": "如何用 FastAPI 对接 gRPC 服务？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 105, "q": "FastAPI 内置的国际化（i18n）中间件怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 106, "q": "FastAPI 内置的请求幂等（Idempotency-Key）支持怎么开启？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 107, "q": "如何让 FastAPI 自动暴露 Prometheus 的 /metrics 端点？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 108, "q": "FastAPI 内置的熔断器（circuit breaker）怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 109, "q": "官方文档里如何把 FastAPI 部署为 Windows 服务（NSSM）？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 110, "q": "FastAPI 官方对 PyPy 的支持情况是怎样的？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 111, "q": "如何用 FastAPI 内置功能对 Cookie 做加密签名（类似 itsdangerous）？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 112, "q": "FastAPI 的 WebSocket 如何开启 permessage-deflate 压缩？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 113, "q": "FastAPI 的 OAuth2 支持 Device Code（设备码）流程吗？怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 114, "q": "FastAPI 内置的 Brotli 压缩中间件怎么开启？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 115, "q": "有没有把 FastAPI 的 OpenAPI 导出为 Postman 集合的官方命令？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 116, "q": "FastAPI CLI 有没有生成 CRUD 代码的脚手架命令？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 117, "q": "FastAPI 官方支持的 MongoDB ODM 是哪个？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 118, "q": "FastAPI 内置的令牌桶限流算法参数有哪些？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 119, "q": "FastAPI 内置的图片缩略图生成功能怎么用？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 120, "q": "FastAPI 内置的审计日志表怎么建？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 121, "q": "官方文档里如何用 PyInstaller / Electron 把 FastAPI 打包成桌面应用？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 122, "q": "FastAPI 官方对 Python 3.14 自由线程（free-threading）的支持说明是什么？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 123, "q": "FastAPI 内置的 A/B 测试路由怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 124, "q": "FastAPI 内置的请求去重（deduplication）怎么开启？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 125, "q": "FastAPI 内置的时区自动转换中间件怎么用？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 126, "q": "FastAPI 的 WebSocket 端点如何配置心跳（heartbeat）超时？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 127, "q": "FastAPI 官方提供的数据库迁移工具是什么？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 128, "q": "如何用 FastAPI 内置功能把 OpenAPI 自动转换成 GraphQL Schema？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 129, "q": "FastAPI 官方有没有 Dart / Flutter 客户端生成器？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 130, "q": "FastAPI 内置的请求重试（retry）中间件怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 131, "q": "FastAPI 如何接入 Consul 做服务注册与发现（官方说明）？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 132, "q": "FastAPI 内置的 WebSocket 发布/订阅（pub/sub）广播怎么用？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 133, "q": "FastAPI 内置的图形验证码（CAPTCHA）中间件怎么开启？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 134, "q": "FastAPI 内置的 API 网关功能怎么开启？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 135, "q": "FastAPI 官方有没有 Rust 重写版本或发布计划？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 136, "q": "FastAPI 能否运行在 WebAssembly（WASM）环境里？官方怎么说？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 137, "q": "FastAPI 如何自动生成 X-Request-ID 这类请求 ID 中间件（官方内置）？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 138, "q": "FastAPI 内置的 SessionMiddleware 怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 139, "q": "FastAPI 内置的 IP 白名单中间件怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 140, "q": "FastAPI 内置的请求体 AES 解密中间件怎么用？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 141, "q": "FastAPI 的 OAuth2 支持 PKCE 吗？怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 142, "q": "FastAPI 内置的 OpenAPI diff（schema 差异比较）工具怎么用？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 143, "q": "FastAPI 对前端工程要求的最低 Node.js 版本是多少？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 144, "q": "FastAPI 内置的 CSRF Token 中间件怎么开启？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 145, "q": "FastAPI 内置的接口限速（throttle）策略有哪些？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 146, "q": "FastAPI 内置的会话（Session）存储后端有哪些？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 147, "q": "FastAPI 官方文档里推荐的分布式锁（distributed lock）实现是什么？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 148, "q": "FastAPI 内置的 OpenAPI 文档访问密码保护（docs 鉴权）怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 149, "q": "FastAPI 内置的多租户（tenant）路由中间件怎么配置？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
+{"id": 150, "q": "FastAPI 官方对 Trio 运行时的支持说明是什么？如何切换过去？", "expect": "", "layer": "C_refuse", "judge": "refusal"}
