@@ -12,13 +12,13 @@
 ```mermaid
 flowchart LR
     subgraph Client
-        W[浏览器 / curl / 前端]
+        W["浏览器 / curl / 前端"]
     end
 
     subgraph API[FastAPI]
-        R1[POST /chat  SSE]
-        R2[POST /chat/answer]
-        R3[/ingest /documents /sessions]
+        R1["POST /chat (SSE)"]
+        R2["POST /chat/answer"]
+        R3["POST /ingest /documents /sessions"]
     end
 
     subgraph Service
@@ -29,27 +29,30 @@ flowchart LR
         RR[Reranker 混合精排]
         MEM[Memory 会话记忆]
         LLM[LLMClient]
+        EM["Embedder"]
+        IG["IngestService"]
+        APIC["call_api"]
     end
 
     subgraph Storage
         CH[(ChromaDB 向量库)]
-        DB[(SQLite 文档/会话)]
-        OL[Ollama qwen3.5:9b / bge-m3]
+        DB[(SQLite 文档会话)]
+        OL["Ollama qwen3.5:9b / bge-m3"]
     end
 
     W --> R1 & R2 & R3
     R1 & R2 --> QA
-    R3 --> IG[IngestService] --> CH & DB
+    R3 --> IG --> CH & DB
     QA --> AG
     AG --> RT
     AG --> MEM
-    AG --> APIC[call_api]
+    AG --> APIC
     QA --> RT --> CH
     RT --> BM
     RT --> RR
     QA --> MEM --> DB
     QA --> LLM --> OL
-    RT --> EM[Embedder] --> OL
+    RT --> EM --> OL
 ```
 
 **请求链路（/chat）**
